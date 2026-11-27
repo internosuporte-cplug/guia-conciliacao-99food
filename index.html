@@ -18,6 +18,9 @@
       --green-soft: #dcfce7;
       --orange: #ea580c;
       --orange-soft: #ffedd5;
+      --blue: #0284c7;
+      --blue-dark: #0369a1;
+      --blue-soft: #e0f2fe;
     }
 
     * {
@@ -134,6 +137,77 @@
       font-size: 15px;
     }
 
+    /* Downloads de Versão */
+    .downloads-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .download-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .download-info {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pill-blue {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+    }
+
+    .download-card h3 {
+      font-size: 16px;
+      color: #0f172a;
+    }
+
+    .download-meta {
+      font-size: 13px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #0f172a;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .btn-download:hover {
+      background: var(--blue-dark);
+    }
+
+    .btn-download:active {
+      transform: scale(0.99);
+    }
+
+    /* Fórmulas */
     .formulas-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -198,6 +272,7 @@
       color: var(--orange);
     }
 
+    /* Etapas */
     .step-card {
       display: flex;
       flex-direction: column;
@@ -405,6 +480,36 @@
       <h1>Conciliação de Pedidos 99Food no PDV</h1>
       <div class="context-box">
         <strong>Contexto:</strong> O método <span>"Compre Agora e Pague Depois"</span> da 99Food estava enviando os métodos de pagamento incorretos no JSON e cancelando pedidos no PDV. Enquanto a 99Food ajusta do lado deles, foi liberada a conciliação manual de valores para evitar perda de vendas.
+      </div>
+    </div>
+
+    <!-- Downloads das Versões -->
+    <div class="card">
+      <div class="section-title">
+        <span class="icon-box">⬇️</span>
+        <span>Arquivos de Atualização (Versão 99Food)</span>
+      </div>
+      <div class="downloads-grid">
+        <div class="download-card">
+          <div class="download-info">
+            <span class="pill-blue">Servidor</span>
+            <h3>CPServer (99Food)</h3>
+            <span class="download-meta">CPServer-99_FOOD.jar</span>
+          </div>
+          <a class="btn-download" href="https://www.dropbox.com/scl/fi/1geblzhne8m435gypv0h9/CPServer-99_FOOD.jar?rlkey=bvsp8i2kzbd07zc56vduravlk&st=gkusffud&e=1&dl=0" target="_blank" rel="noopener noreferrer">
+            ⬇ Baixar CPServer
+          </a>
+        </div>
+        <div class="download-card">
+          <div class="download-info">
+            <span class="pill-blue">Frente de Caixa</span>
+            <h3>Terminal PDV (99Food)</h3>
+            <span class="download-meta">CPlugPdv2Install-99_FOOD.exe</span>
+          </div>
+          <a class="btn-download" href="https://www.dropbox.com/scl/fi/2tjao99b64trxa0rpwb4m/CPlugPdv2Install-99_FOOD.exe?rlkey=03p1rmn5wv2sl4hdapj7oshq3&st=97fkpoq6&e=1&dl=0" target="_blank" rel="noopener noreferrer">
+            ⬇ Baixar Instalador Terminal
+          </a>
+        </div>
       </div>
     </div>
 
